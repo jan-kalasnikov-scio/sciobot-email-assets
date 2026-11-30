@@ -7,5 +7,6 @@ Public images for ScioBot e-mails sent through Ecomail. Templates load them from
 Avoid jsDelivr's `@<version>` URLs: Ecomail's preview did not load images whose URL contains `@`.
 
 - `novinky-skoly/`: news e-mail for schools (Ecomail templates 352 and 353), November 2026.
+- `advent-scioboti-plus/`: Advent tips e-mail for all ScioBot+ users, December 2026.
 
-Source designs live in the private `sciocz/sciobot-next` repository (`design/email-novinky-skoly.pen`, `docs/emails/crm-skoly/`).
+Source designs live in the private `sciocz/sciobot-next` repository (`design/email-novinky-skoly.pen`, `docs/emails/crm-skoly/`, `design/email-advent-scioboti-plus.pen`, `docs/emails/advent-scioboti-plus/`).
